@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Decorator/CertificateDecorator.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Strategy/Course.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/ObserverPattern/Observer.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Strategy/CurveGrading.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/ObserverPattern/ObserverMain.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Decorator/DiscussionForumDecorator.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Visitor/DataExporterVisitor.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Strategy/StartegyMain.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Visitor/VideoItem.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/ObserverPattern/Course.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Visitor/QuizItem.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Decorator/DecoratorMain.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/ObserverPattern/Subject.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/ObserverPattern/Student.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Strategy/NumericGrading.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Decorator/BaseCourse.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/SingelTon/MainClassSingelTon.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Visitor/ContentAnalyticsVisitor.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Decorator/CourseDecorator.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/SingelTon/SystemLogManager.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Visitor/VisitorMain.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Visitor/CourseElementVisitor.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Visitor/PdfItem.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Strategy/GradingStrategy.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Visitor/ICourseElement.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Strategy/PassFailGrading.java</file>
+            <file>file:/C:/Users/Stadia%20TECH/Desktop/DP/src/Decorator/ICourseComponent.java</file>
+        </group>
+    </open-files>
+</project-private>
